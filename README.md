@@ -8,11 +8,17 @@ Enter the total number of notebooks and enter how many notebooks can be put in e
 
 ## Example
 Enter total number of notebooks: 12
+
 Enter how many notebooks can fit inside a box: 10
+
 The total number of notebooks are 12
+
 The amount of notebooks that can be put inside a box is 10
+
 The number of full boxes is 1
+
 The number of loose notebooks is 2
+
 2 Loose notebooks will go in the loose pack
 
 ## Repository link
